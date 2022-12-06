@@ -14,6 +14,9 @@
         <module>pacebox-oss-bdyun</module>
         <module>pacebox-oss-ftp</module>
     </modules>
+    <name>pacebox-oss-parent</name>
+    <description>pacebox-oss-extend</description>
+    <url>https://gitee.com/pacebox/pacebox-oss-parent.git</url>
 
     <properties>
         <maven.compiler.source>8</maven.compiler.source>
