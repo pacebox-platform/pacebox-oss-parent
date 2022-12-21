@@ -66,6 +66,7 @@ public class AliyunOssHandler implements BaseOssHandler {
             } else if (request.getStorageType() == OssStorageType.FILE) {
                 putObjectResult = ossClient.putObject(request.getBucketName(), request.getKey(), request.getFile());
             }
+            assert putObjectResult != null;
             result.setRequestId(putObjectResult.getRequestId());
             result.setEtag(putObjectResult.getETag());
             result.setSuccess(true);

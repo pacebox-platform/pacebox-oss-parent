@@ -59,8 +59,7 @@ public class FtpLocalHandler implements BaseOssHandler {
             try {
                 client.logout();
                 client.disconnect();
-            } catch (IOException e) {
-
+            } catch (IOException ignored) {
             }
         }
     }

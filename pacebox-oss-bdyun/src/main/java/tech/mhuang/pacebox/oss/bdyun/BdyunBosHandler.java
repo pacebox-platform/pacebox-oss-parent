@@ -61,6 +61,7 @@ public class BdyunBosHandler implements BaseOssHandler {
             } else if (request.getStorageType() == OssStorageType.FILE) {
                 putObjectResult = bosClient.putObject(request.getBucketName(), request.getKey(), request.getFile());
             }
+            assert putObjectResult != null;
             result.setEtag(putObjectResult.getETag());
             result.setSuccess(true);
         } catch (Exception e) {

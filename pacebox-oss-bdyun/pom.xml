@@ -5,7 +5,7 @@
     <parent>
         <artifactId>pacebox-oss-parent</artifactId>
         <groupId>tech.mhuang.pacebox</groupId>
-        <version>1.0.0</version>
+        <version>1.0.0-jdk17</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
@@ -15,6 +15,12 @@
         <dependency>
             <groupId>com.baidubce</groupId>
             <artifactId>bce-java-sdk</artifactId>
+            <exclusions>
+                <exclusion>
+                    <artifactId>jdk.tools</artifactId>
+                    <groupId>jdk.tools</groupId>
+                </exclusion>
+            </exclusions>
         </dependency>
     </dependencies>
 </project>

@@ -69,6 +69,7 @@ public class TencentCosHandler implements BaseOssHandler {
             } else if (request.getStorageType() == OssStorageType.FILE) {
                 putObjectResult = cosClient.putObject(request.getBucketName(), request.getFileName(), request.getFile());
             }
+            assert putObjectResult != null;
             result.setRequestId(putObjectResult.getRequestId());
             result.setEtag(putObjectResult.getETag());
             result.setSuccess(true);
