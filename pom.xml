@@ -7,7 +7,7 @@
     <groupId>tech.mhuang.pacebox</groupId>
     <artifactId>pacebox-oss-parent</artifactId>
     <packaging>pom</packaging>
-    <version>1.0.1-jdk17</version>
+    <version>1.0.2-jdk17</version>
     <modules>
         <module>pacebox-oss-aliyun</module>
         <module>pacebox-oss-tencent</module>
@@ -24,10 +24,10 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>utf-8</project.reporting.outputEncoding>
         <java.version>17</java.version>
-        <oss.base.version>1.0.5-jdk17</oss.base.version>
+        <oss.base.version>1.0.6-jdk17</oss.base.version>
         <oss.aliyun.version>3.16.0</oss.aliyun.version>
-        <oss.tencent.version>5.6.112</oss.tencent.version>
-        <oss.bd.version>0.10.236</oss.bd.version>
+        <oss.tencent.version>5.6.127</oss.tencent.version>
+        <oss.bd.version>0.10.243</oss.bd.version>
         <oss.ftp.version>3.8.0</oss.ftp.version>
     </properties>
     <dependencies>
