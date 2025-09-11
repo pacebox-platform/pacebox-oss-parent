@@ -5,10 +5,12 @@
     <parent>
         <artifactId>pacebox-oss-parent</artifactId>
         <groupId>tech.mhuang.pacebox</groupId>
-        <version>1.0.6-jdk21</version>
+        <version>1.0.8-jdk24</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
-
+    <name>pacebox-oss-ftp</name>
+    <description>pacebox-oss-ftp</description>
+    <url>https://gitee.com/pacebox/pacebox-oss-parent.git</url>
     <artifactId>pacebox-oss-ftp</artifactId>
     <dependencies>
         <dependency>

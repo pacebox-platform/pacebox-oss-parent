@@ -5,12 +5,14 @@
     <parent>
         <artifactId>pacebox-oss-parent</artifactId>
         <groupId>tech.mhuang.pacebox</groupId>
-        <version>1.0.6-jdk21</version>
+        <version>1.0.8-jdk24</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <artifactId>pacebox-oss-bdyun</artifactId>
-
+    <name>pacebox-oss-bdyun</name>
+    <description>pacebox-oss-bdyun</description>
+    <url>https://gitee.com/pacebox/pacebox-oss-parent.git</url>
     <dependencies>
         <dependency>
             <groupId>com.baidubce</groupId>

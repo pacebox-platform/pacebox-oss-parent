@@ -66,7 +66,7 @@ public class FtpLocalHandler implements BaseOssHandler {
 
     @Override
     public OssUploadResult upload(OssUploadRequest request) {
-        OssUploadResult.OssUploadResultBuilder result = OssUploadResult.builder().extendParam(request.getExtendParam());
+        OssUploadResult.OssUploadResultBuilder result = OssUploadResult.builder().withExtendParam(request.getExtendParam());
         FTPClient client = null;
         try {
             client = getClient();
@@ -97,9 +97,9 @@ public class FtpLocalHandler implements BaseOssHandler {
                     request.getFile().delete();
                 }
             }
-            result.success(true);
+            result.withSuccess(true);
         } catch (Exception e) {
-            result.throwable(e).message(ExceptionUtil.getMessage(e));
+            result.withThrowable(e).withMessage(ExceptionUtil.getMessage(e));
         } finally {
             resume(client);
         }
@@ -109,7 +109,7 @@ public class FtpLocalHandler implements BaseOssHandler {
 
     @Override
     public OssDownloadResult download(OssDownloadRequest request) {
-        OssDownloadResult.OssDownloadResultBuilder result = OssDownloadResult.builder().extendParam(request.getExtendParam());
+        OssDownloadResult.OssDownloadResultBuilder result = OssDownloadResult.builder().withExtendParam(request.getExtendParam());
         FTPClient client = null;
         ByteArrayOutputStream out = null;
         try {
@@ -118,9 +118,9 @@ public class FtpLocalHandler implements BaseOssHandler {
             client.changeWorkingDirectory(request.getBucketName());
             client.setFileType(FTPClient.BINARY_FILE_TYPE);
             client.retrieveFile(request.getKey(), out);
-            result.byteArray(out.toByteArray()).success(true);
+            result.withByteArray(out.toByteArray()).withSuccess(true);
         } catch (Exception e) {
-            result.throwable(e).message(ExceptionUtil.getMessage(e));
+            result.withThrowable(e).withMessage(ExceptionUtil.getMessage(e));
         } finally {
             IOUtil.close(out);
             resume(client);
@@ -130,15 +130,15 @@ public class FtpLocalHandler implements BaseOssHandler {
 
     @Override
     public OssDeleteResult delete(OssDeleteRequest request) {
-        OssDeleteResult.OssDeleteResultBuilder result = OssDeleteResult.builder().extendParam(request.getExtendParam());
+        OssDeleteResult.OssDeleteResultBuilder result = OssDeleteResult.builder().withExtendParam(request.getExtendParam());
         FTPClient client = null;
         try {
             client = getClient();
             client.changeWorkingDirectory(request.getBucketName());
             client.dele(request.getKey());
-            result.success(true);
+            result.withSuccess(true);
         } catch (Exception e) {
-            result.throwable(e).message(ExceptionUtil.getMessage(e));
+            result.withThrowable(e).withMessage(ExceptionUtil.getMessage(e));
         } finally {
             resume(client);
         }
