@@ -26,8 +26,8 @@
         <java.version>25</java.version>
         <oss.base.version>1.0.1-jdk25</oss.base.version>
         <oss.aliyun.version>3.18.3</oss.aliyun.version>
-        <oss.tencent.version>5.6.257</oss.tencent.version>
-        <oss.bd.version>0.10.396</oss.bd.version>
+        <oss.tencent.version>5.6.259</oss.tencent.version>
+        <oss.bd.version>0.10.400</oss.bd.version>
         <oss.ftp.version>3.12.0</oss.ftp.version>
     </properties>
     <dependencies>
